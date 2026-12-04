@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": false,
+    "outDir": "./dist",
+    "rootDir": "..",
+    "types": ["node"],
+    "typeRoots": ["../frontend/node_modules/@types"],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["../frontend/src/*"],
+      "@/data/local-store": ["./stubs/local-store.ts"]
+    }
+  },
+  "include": [
+    "./gap-smoke.test.ts",
+    "./stubs/**/*.ts",
+    "../frontend/src/data/local-store.ts"
+  ]
+}
